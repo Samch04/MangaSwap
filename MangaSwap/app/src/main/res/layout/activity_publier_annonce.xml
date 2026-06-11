@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fond">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvRetour"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Publier une annonce"
+            android:textColor="@color/accent"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <RelativeLayout
+            android:id="@+id/layoutPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:background="@drawable/bg_zone_photo"
+            android:layout_marginBottom="18dp">
+
+            <ImageView
+                android:id="@+id/imgManga"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/tvIconePhoto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📷"
+                android:textSize="34sp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="26dp"/>
+
+            <TextView
+                android:id="@+id/tvTextePhoto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ajouter des photos"
+                android:textColor="@color/texte_gris"
+                android:textSize="12sp"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@id/tvIconePhoto"
+                android:layout_marginTop="6dp"/>
+
+        </RelativeLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Titre du manga *" android:textColor="@color/texte_gris"
+            android:textSize="12sp" android:layout_marginBottom="4dp"/>
+        <EditText
+            android:id="@+id/etTitre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex : One Piece"
+            android:textColor="@color/texte_blanc"
+            android:textColorHint="@color/texte_gris"
+            android:background="@drawable/bg_champ"
+            android:padding="13dp"
+            android:inputType="text"
+            android:layout_marginBottom="14dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Auteur *" android:textColor="@color/texte_gris"
+            android:textSize="12sp" android:layout_marginBottom="4dp"/>
+        <EditText
+            android:id="@+id/etAuteur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex : Eiichiro Oda"
+            android:textColor="@color/texte_blanc"
+            android:textColorHint="@color/texte_gris"
+            android:background="@drawable/bg_champ"
+            android:padding="13dp"
+            android:inputType="text"
+            android:layout_marginBottom="14dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Genre *" android:textColor="@color/texte_gris"
+            android:textSize="12sp" android:layout_marginBottom="4dp"/>
+        <Spinner
+            android:id="@+id/spinnerGenre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_champ"
+            android:padding="8dp"
+            android:layout_marginBottom="14dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Numéro de tome" android:textColor="@color/texte_gris"
+            android:textSize="12sp" android:layout_marginBottom="4dp"/>
+        <EditText
+            android:id="@+id/etTome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex : 1"
+            android:textColor="@color/texte_blanc"
+            android:textColorHint="@color/texte_gris"
+            android:background="@drawable/bg_champ"
+            android:padding="13dp"
+            android:inputType="number"
+            android:layout_marginBottom="14dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="État du manga *" android:textColor="@color/texte_gris"
+            android:textSize="12sp" android:layout_marginBottom="4dp"/>
+        <Spinner
+            android:id="@+id/spinnerEtat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_champ"
+            android:padding="8dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Type d'offre *" android:textColor="@color/texte_gris"
+            android:textSize="12sp" android:layout_marginBottom="8dp"/>
+        <RadioGroup
+            android:id="@+id/radioGroupOffre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+            <RadioButton android:id="@+id/radioEchange"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Échange"
+                android:textColor="@color/texte_blanc" android:buttonTint="@color/accent"/>
+            <RadioButton android:id="@+id/radioVente"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Vente"
+                android:textColor="@color/texte_blanc" android:buttonTint="@color/accent"/>
+            <RadioButton android:id="@+id/radioPret"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Prêt"
+                android:textColor="@color/texte_blanc" android:buttonTint="@color/accent"/>
+        </RadioGroup>
+
+        <LinearLayout
+            android:id="@+id/layoutPrix"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginBottom="14dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Prix (FCFA) *" android:textColor="@color/texte_gris"
+                android:textSize="12sp" android:layout_marginBottom="4dp"/>
+            <EditText
+                android:id="@+id/etPrix"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Ex : 1500"
+                android:textColor="@color/texte_blanc"
+                android:textColorHint="@color/texte_gris"
+                android:background="@drawable/bg_champ"
+                android:padding="13dp"
+                android:inputType="numberDecimal"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutCherche"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginBottom="14dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Ce que je cherche en échange" android:textColor="@color/texte_gris"
+                android:textSize="12sp" android:layout_marginBottom="4dp"/>
+            <EditText
+                android:id="@+id/etCherche"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Ex : Naruto T.1"
+                android:textColor="@color/texte_blanc"
+                android:textColorHint="@color/texte_gris"
+                android:background="@drawable/bg_champ"
+                android:padding="13dp"
+                android:inputType="text"/>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Ville *" android:textColor="@color/texte_gris"
+            android:textSize="12sp" android:layout_marginBottom="4dp"/>
+        <EditText
+            android:id="@+id/etVille"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex : Dakar"
+            android:textColor="@color/texte_blanc"
+            android:textColorHint="@color/texte_gris"
+            android:background="@drawable/bg_champ"
+            android:padding="13dp"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="22dp"/>
+
+        <Button
+            android:id="@+id/btnPublier"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Publier l'annonce"
+            android:textColor="#ffffff"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:padding="14dp"
+            android:background="@drawable/bg_bouton"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

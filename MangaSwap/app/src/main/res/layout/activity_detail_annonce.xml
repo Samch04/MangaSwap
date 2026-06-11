@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fond">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:background="@color/bordure">
+
+            <ImageView
+                android:id="@+id/imgDetail"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/tvEmojiDetail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📚"
+                android:textSize="90sp"
+                android:layout_centerInParent="true"/>
+
+            <TextView
+                android:id="@+id/tvPrecedent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="‹"
+                android:textColor="#ffffff"
+                android:textSize="40sp"
+                android:paddingHorizontal="16dp"
+                android:background="#55000000"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/tvSuivant"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textColor="#ffffff"
+                android:textSize="40sp"
+                android:paddingHorizontal="16dp"
+                android:background="#55000000"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/tvCompteur"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1 / 1"
+                android:textColor="#ffffff"
+                android:textSize="12sp"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="3dp"
+                android:background="#55000000"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginBottom="8dp"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/tvRetour"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="← Retour"
+                android:textColor="#ffffff"
+                android:textSize="14sp"
+                android:padding="16dp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"/>
+
+            <TextView
+                android:id="@+id/tvTypeOffre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Échange"
+                android:textColor="#ffffff"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:background="@drawable/bg_badge_echange"
+                android:layout_alignParentBottom="true"
+                android:layout_alignParentStart="true"
+                android:layout_margin="12dp"/>
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvTitre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="One Piece T.1"
+                android:textColor="@color/texte_blanc"
+                android:textSize="22sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvAuteur"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Eiichiro Oda"
+                android:textColor="@color/texte_gris"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp"/>
+
+            <TextView
+                android:id="@+id/tvStatutDetail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="● Disponible"
+                android:textColor="@color/vert"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/bordure"
+                android:layout_marginVertical="16dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="État"
+                    android:textColor="@color/texte_gris"
+                    android:textSize="13sp"/>
+                <TextView
+                    android:id="@+id/tvEtat"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Très bon état"
+                    android:textColor="@color/texte_blanc"
+                    android:textSize="13sp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutPrix"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp"
+                android:visibility="gone">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Prix"
+                    android:textColor="@color/texte_gris"
+                    android:textSize="13sp"/>
+                <TextView
+                    android:id="@+id/tvPrix"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1500 FCFA"
+                    android:textColor="@color/vente"
+                    android:textSize="13sp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutCherche"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp"
+                android:visibility="gone">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Cherche"
+                    android:textColor="@color/texte_gris"
+                    android:textSize="13sp"/>
+                <TextView
+                    android:id="@+id/tvCherche"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="À négocier"
+                    android:textColor="@color/texte_blanc"
+                    android:textSize="13sp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/bordure"
+                android:layout_marginVertical="16dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                <TextView
+                    android:id="@+id/tvInitiales"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:text="AD"
+                    android:textColor="@color/accent_clair"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:background="@drawable/bg_cercle"/>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginStart="12dp">
+                    <TextView
+                        android:id="@+id/tvNomVendeur"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ali Diop"
+                        android:textColor="@color/texte_blanc"
+                        android:textSize="14sp"
+                        android:textStyle="bold"/>
+                    <TextView
+                        android:id="@+id/tvVilleVendeur"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Dakar · Membre depuis 2024"
+                        android:textColor="@color/texte_gris"
+                        android:textSize="12sp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/bordure"
+                android:layout_marginVertical="16dp"/>
+
+            <TextView
+                android:id="@+id/btnWhatsapp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Contacter sur WhatsApp"
+                android:textColor="#ffffff"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:padding="13dp"
+                android:background="@drawable/bg_bouton_whatsapp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/btnSMS"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Envoyer un SMS"
+                android:textColor="#ffffff"
+                android:gravity="center"
+                android:padding="13dp"
+                android:background="@drawable/bg_bouton_secondaire"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/btnFavori"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="❤️ Ajouter aux favoris"
+                android:textColor="@color/accent_clair"
+                android:gravity="center"
+                android:padding="13dp"
+                android:background="@drawable/bg_bouton_contour"/>
+
+            <TextView
+                android:id="@+id/btnStatut"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Marquer comme échangé"
+                android:textColor="#ffffff"
+                android:gravity="center"
+                android:padding="13dp"
+                android:background="@drawable/bg_bouton_secondaire"
+                android:layout_marginTop="10dp"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

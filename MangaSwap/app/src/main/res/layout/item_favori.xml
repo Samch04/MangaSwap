@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_carte"
+    android:padding="13dp"
+    android:layout_marginHorizontal="14dp"
+    android:layout_marginTop="12dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:text="📚"
+        android:textSize="28sp"
+        android:gravity="center"
+        android:background="@color/bordure"/>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="13dp">
+        <TextView
+            android:id="@+id/tvTitreFavori"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="One Piece T.1"
+            android:textColor="@color/texte_blanc"
+            android:textSize="14sp"
+            android:textStyle="bold"/>
+        <TextView
+            android:id="@+id/tvTypeOffreFavori"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Échange"
+            android:textColor="@color/vert"
+            android:textSize="12sp"
+            android:layout_marginTop="3dp"/>
+        <TextView
+            android:id="@+id/tvVilleFavori"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ali · Dakar"
+            android:textColor="@color/texte_gris"
+            android:textSize="11sp"
+            android:layout_marginTop="3dp"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvSupprimerFavori"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🗑️"
+        android:textSize="20sp"
+        android:padding="8dp"/>
+
+</LinearLayout>

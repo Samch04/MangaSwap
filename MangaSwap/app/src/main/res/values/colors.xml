@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fond">#0D0B0C</color>
+    <color name="carte">#1A1416</color>
+    <color name="surface">#1C1719</color>
+    <color name="navbar">#070606</color>
+    <color name="bordure">#2A1518</color>
+    <color name="initiales">#2A1518</color>
+
+    <color name="accent">#C8102E</color>
+    <color name="accent_clair">#FF5A6E</color>
+
+    <color name="texte_blanc">#F2EEF0</color>
+    <color name="texte_gris">#8A7C7F</color>
+
+    <color name="vert">#3DDC97</color>
+    <color name="vente">#FF6B81</color>
+    <color name="pret">#F39C12</color>
+    <color name="whatsapp">#25D366</color>
+</resources>

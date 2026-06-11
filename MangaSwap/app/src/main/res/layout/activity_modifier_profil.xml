@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fond">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvRetour"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Modifier mes infos"
+            android:textColor="@color/accent"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Nom complet" android:textColor="@color/texte_gris"
+            android:textSize="12sp" android:layout_marginBottom="4dp"/>
+        <EditText
+            android:id="@+id/etNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/texte_blanc"
+            android:textColorHint="@color/texte_gris"
+            android:background="@drawable/bg_champ"
+            android:padding="13dp"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="14dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Téléphone" android:textColor="@color/texte_gris"
+            android:textSize="12sp" android:layout_marginBottom="4dp"/>
+        <EditText
+            android:id="@+id/etTelephone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/texte_blanc"
+            android:textColorHint="@color/texte_gris"
+            android:background="@drawable/bg_champ"
+            android:padding="13dp"
+            android:inputType="phone"
+            android:layout_marginBottom="14dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Ville" android:textColor="@color/texte_gris"
+            android:textSize="12sp" android:layout_marginBottom="4dp"/>
+        <EditText
+            android:id="@+id/etVille"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/texte_blanc"
+            android:textColorHint="@color/texte_gris"
+            android:background="@drawable/bg_champ"
+            android:padding="13dp"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="22dp"/>
+
+        <Button
+            android:id="@+id/btnEnregistrer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enregistrer"
+            android:textColor="#ffffff"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:padding="14dp"
+            android:background="@drawable/bg_bouton"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/fond">
+
+    <TextView
+        android:id="@+id/tvRetour"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="← Mon Profil"
+        android:textColor="@color/accent"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:padding="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_carte"
+        android:padding="16dp"
+        android:layout_marginHorizontal="14dp"
+        android:layout_marginBottom="14dp">
+
+        <TextView
+            android:id="@+id/tvInitiales"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:text="👤"
+            android:textColor="@color/accent_clair"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@drawable/bg_cercle"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="16dp">
+            <TextView android:id="@+id/tvNom"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Nom" android:textColor="@color/texte_blanc"
+                android:textSize="17sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvTelephone"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Téléphone" android:textColor="@color/texte_gris"
+                android:textSize="12sp" android:layout_marginTop="3dp"/>
+            <TextView android:id="@+id/tvVille"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Ville" android:textColor="@color/texte_gris"
+                android:textSize="12sp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvModifier"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="✏️ Modifier mes infos"
+        android:textColor="@color/texte_blanc"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:padding="13dp"
+        android:background="@drawable/bg_bouton_secondaire"
+        android:layout_marginHorizontal="14dp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mes annonces publiées"
+        android:textColor="@color/accent"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvAucuneAnnonce"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tu n'as publié aucune annonce"
+        android:textColor="@color/texte_gris"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:padding="24dp"
+        android:visibility="gone"/>
+
+    <ListView
+        android:id="@+id/lvMesAnnonces"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@null"
+        android:dividerHeight="0dp"/>
+
+    <TextView
+        android:id="@+id/btnDeconnexion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Déconnexion"
+        android:textColor="@color/accent_clair"
+        android:gravity="center"
+        android:padding="13dp"
+        android:background="@drawable/bg_bouton_contour"
+        android:layout_margin="14dp"/>
+
+</LinearLayout>
